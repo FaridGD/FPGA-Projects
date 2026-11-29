@@ -1,0 +1,50 @@
+GED
+
+	Undo Commands
+	     1.	Insert Bus
+	     2.	Properties
+	     3.	Insert Bus
+	     4.	Properties
+	     5.	Copy
+	     6.	Insert Symbol
+	     7.	Resize
+	     8.	Move
+	     9.	Resize
+	    10.	Insert Bus
+	    11.	Move
+	    12.	Move
+	    13.	Move
+	    14.	Move
+	    15.	Resize
+	    16.	Resize
+	    17.	Move
+	    18.	Move
+	    19.	Insert Bus
+	    20.	Move
+	    21.	Move
+	    22.	Insert Symbol
+	    23.	Insert Symbol
+	    24.	Delete
+	    25.	Delete
+	    26.	Delete
+	    27.	Insert Symbol
+	    28.	Delete
+	    29.	Delete
+	    30.	Move
+	    31.	Copy
+	    32.	Move
+	    33.	Properties
+	    34.	Insert Symbol
+	    35.	Move
+	    36.	Properties
+	    37.	Copy
+	    38.	Properties
+	    39.	Insert Symbol
+
+
+RPW
+
+	Undo Commands
+	     1.	||Compilation Report||Flow Summary
+
+

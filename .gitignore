@@ -1,0 +1,48 @@
+# Quartus generated files
+db/
+incremental_db/
+output_files/
+export_db/
+ПК СВ/
+vhdl_verilog_tutorial/
+
+# Reports and logs
+*.rpt
+*.summary
+*.log
+*.qarlog
+
+# Work files
+*.qws
+*.bak
+*.tmp
+
+# Programming output files
+*.sof
+*.pof
+*.jic
+*.rbf
+
+*.rar
+
+
+# Quartus generated files
+*.done
+*.pin
+*.dpf
+*.smsg
+*.fit.smsg
+*.map.smsg
+
+# Generated simulation files
+*_waveforms.html
+*_wave0.jpg
+*_wave1.jpg
+
+# Generated Verilog files
+*_bb.v
+*_syn.v
+
+# Archives
+*.rar
+*.zip

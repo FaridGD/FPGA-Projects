@@ -1,0 +1,529 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+
+/*
+Copyright (C) 1991-2010 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+
+HEADER
+{
+	VERSION = 1;
+	TIME_UNIT = ns;
+	DATA_OFFSET = 0.0;
+	DATA_DURATION = 1000.0;
+	SIMULATION_TIME = 1000.0;
+	GRID_PHASE = 0.0;
+	GRID_PERIOD = 10.0;
+	GRID_DUTY_CYCLE = 50;
+}
+
+SIGNAL("x3")
+{
+	VALUE_TYPE = NINE_LEVEL_BIT;
+	SIGNAL_TYPE = SINGLE_BIT;
+	WIDTH = 1;
+	LSB_INDEX = -1;
+	DIRECTION = INPUT;
+	PARENT = "";
+}
+
+SIGNAL("x2")
+{
+	VALUE_TYPE = NINE_LEVEL_BIT;
+	SIGNAL_TYPE = SINGLE_BIT;
+	WIDTH = 1;
+	LSB_INDEX = -1;
+	DIRECTION = INPUT;
+	PARENT = "";
+}
+
+SIGNAL("x1")
+{
+	VALUE_TYPE = NINE_LEVEL_BIT;
+	SIGNAL_TYPE = SINGLE_BIT;
+	WIDTH = 1;
+	LSB_INDEX = -1;
+	DIRECTION = INPUT;
+	PARENT = "";
+}
+
+SIGNAL("x0")
+{
+	VALUE_TYPE = NINE_LEVEL_BIT;
+	SIGNAL_TYPE = SINGLE_BIT;
+	WIDTH = 1;
+	LSB_INDEX = -1;
+	DIRECTION = INPUT;
+	PARENT = "";
+}
+
+SIGNAL("z7")
+{
+	VALUE_TYPE = NINE_LEVEL_BIT;
+	SIGNAL_TYPE = SINGLE_BIT;
+	WIDTH = 1;
+	LSB_INDEX = -1;
+	DIRECTION = OUTPUT;
+	PARENT = "";
+}
+
+SIGNAL("z6")
+{
+	VALUE_TYPE = NINE_LEVEL_BIT;
+	SIGNAL_TYPE = SINGLE_BIT;
+	WIDTH = 1;
+	LSB_INDEX = -1;
+	DIRECTION = OUTPUT;
+	PARENT = "";
+}
+
+SIGNAL("z5")
+{
+	VALUE_TYPE = NINE_LEVEL_BIT;
+	SIGNAL_TYPE = SINGLE_BIT;
+	WIDTH = 1;
+	LSB_INDEX = -1;
+	DIRECTION = OUTPUT;
+	PARENT = "";
+}
+
+SIGNAL("z4")
+{
+	VALUE_TYPE = NINE_LEVEL_BIT;
+	SIGNAL_TYPE = SINGLE_BIT;
+	WIDTH = 1;
+	LSB_INDEX = -1;
+	DIRECTION = OUTPUT;
+	PARENT = "";
+}
+
+SIGNAL("z3")
+{
+	VALUE_TYPE = NINE_LEVEL_BIT;
+	SIGNAL_TYPE = SINGLE_BIT;
+	WIDTH = 1;
+	LSB_INDEX = -1;
+	DIRECTION = OUTPUT;
+	PARENT = "";
+}
+
+SIGNAL("z2")
+{
+	VALUE_TYPE = NINE_LEVEL_BIT;
+	SIGNAL_TYPE = SINGLE_BIT;
+	WIDTH = 1;
+	LSB_INDEX = -1;
+	DIRECTION = OUTPUT;
+	PARENT = "";
+}
+
+SIGNAL("z1")
+{
+	VALUE_TYPE = NINE_LEVEL_BIT;
+	SIGNAL_TYPE = SINGLE_BIT;
+	WIDTH = 1;
+	LSB_INDEX = -1;
+	DIRECTION = OUTPUT;
+	PARENT = "";
+}
+
+GROUP("x")
+{
+	MEMBERS = "x3", "x2", "x1", "x0";
+}
+
+GROUP("z")
+{
+	MEMBERS = "z7", "z6", "z5", "z4", "z3", "z2", "z1";
+}
+
+TRANSITION_LIST("x3")
+{
+	NODE
+	{
+		REPEAT = 1;
+		NODE
+		{
+			REPEAT = 1;
+			LEVEL 0 FOR 320.0;
+			LEVEL 1 FOR 320.0;
+		}
+		LEVEL 0 FOR 320.0;
+		LEVEL 1 FOR 40.0;
+	}
+}
+
+TRANSITION_LIST("x2")
+{
+	NODE
+	{
+		REPEAT = 1;
+		NODE
+		{
+			REPEAT = 3;
+			LEVEL 0 FOR 160.0;
+			LEVEL 1 FOR 160.0;
+		}
+		LEVEL 0 FOR 40.0;
+	}
+}
+
+TRANSITION_LIST("x1")
+{
+	NODE
+	{
+		REPEAT = 1;
+		NODE
+		{
+			REPEAT = 6;
+			LEVEL 0 FOR 80.0;
+			LEVEL 1 FOR 80.0;
+		}
+		LEVEL 0 FOR 40.0;
+	}
+}
+
+TRANSITION_LIST("x0")
+{
+	NODE
+	{
+		REPEAT = 1;
+		NODE
+		{
+			REPEAT = 12;
+			LEVEL 0 FOR 40.0;
+			LEVEL 1 FOR 40.0;
+		}
+		LEVEL 0 FOR 40.0;
+	}
+}
+
+TRANSITION_LIST("z7")
+{
+	NODE
+	{
+		REPEAT = 1;
+		LEVEL 0 FOR 85.049;
+		LEVEL 1 FOR 80.0;
+		LEVEL 0 FOR 0.196;
+		LEVEL 1 FOR 79.804;
+		LEVEL 0 FOR 0.198;
+		LEVEL 1 FOR 40.0;
+		LEVEL 0 FOR 39.998;
+		LEVEL 1 FOR 79.804;
+		LEVEL 0 FOR 80.0;
+		LEVEL 1 FOR 0.196;
+		LEVEL 0 FOR 159.723;
+		LEVEL 1 FOR 0.277;
+		LEVEL 0 FOR 79.804;
+		LEVEL 1 FOR 80.0;
+		LEVEL 0 FOR 0.196;
+		LEVEL 1 FOR 79.804;
+		LEVEL 0 FOR 0.198;
+		LEVEL 1 FOR 40.0;
+		LEVEL 0 FOR 39.998;
+		LEVEL 1 FOR 34.755;
+	}
+}
+
+TRANSITION_LIST("z6")
+{
+	NODE
+	{
+		REPEAT = 1;
+		LEVEL 1 FOR 46.861;
+		LEVEL 0 FOR 120.0;
+		LEVEL 1 FOR 79.804;
+		LEVEL 0 FOR 0.196;
+		LEVEL 1 FOR 40.0;
+		LEVEL 0 FOR 40.003;
+		LEVEL 1 FOR 79.801;
+		LEVEL 0 FOR 80.0;
+		LEVEL 1 FOR 0.199;
+		LEVEL 0 FOR 159.728;
+		LEVEL 1 FOR 40.269;
+		LEVEL 0 FOR 120.0;
+		LEVEL 1 FOR 79.804;
+		LEVEL 0 FOR 0.196;
+		LEVEL 1 FOR 40.0;
+		LEVEL 0 FOR 40.003;
+		LEVEL 1 FOR 33.136;
+	}
+}
+
+TRANSITION_LIST("z5")
+{
+	NODE
+	{
+		REPEAT = 1;
+		LEVEL 1 FOR 45.801;
+		LEVEL 0 FOR 40.0;
+		LEVEL 1 FOR 40.0;
+		LEVEL 0 FOR 40.0;
+		LEVEL 1 FOR 0.048;
+		LEVEL 0 FOR 79.952;
+		LEVEL 1 FOR 40.0;
+		LEVEL 0 FOR 40.048;
+		LEVEL 1 FOR 39.952;
+		LEVEL 0 FOR 120.0;
+		LEVEL 1 FOR 0.048;
+		LEVEL 0 FOR 160.0;
+		LEVEL 1 FOR 39.952;
+		LEVEL 0 FOR 40.0;
+		LEVEL 1 FOR 40.0;
+		LEVEL 0 FOR 40.0;
+		LEVEL 1 FOR 0.048;
+		LEVEL 0 FOR 79.952;
+		LEVEL 1 FOR 40.0;
+		LEVEL 0 FOR 40.048;
+		LEVEL 1 FOR 34.151;
+	}
+}
+
+TRANSITION_LIST("z4")
+{
+	NODE
+	{
+		REPEAT = 1;
+		LEVEL 1 FOR 45.57;
+		LEVEL 0 FOR 39.802;
+		LEVEL 1 FOR 80.0;
+		LEVEL 0 FOR 40.198;
+		LEVEL 1 FOR 39.802;
+		LEVEL 0 FOR 0.198;
+		LEVEL 1 FOR 40.0;
+		LEVEL 0 FOR 39.802;
+		LEVEL 1 FOR 80.0;
+		LEVEL 0 FOR 80.0;
+		LEVEL 1 FOR 0.196;
+		LEVEL 0 FOR 160.0;
+		LEVEL 1 FOR 40.002;
+		LEVEL 0 FOR 39.802;
+		LEVEL 1 FOR 80.0;
+		LEVEL 0 FOR 40.198;
+		LEVEL 1 FOR 39.802;
+		LEVEL 0 FOR 0.198;
+		LEVEL 1 FOR 40.0;
+		LEVEL 0 FOR 39.802;
+		LEVEL 1 FOR 34.628;
+	}
+}
+
+TRANSITION_LIST("z3")
+{
+	NODE
+	{
+		REPEAT = 1;
+		LEVEL 1 FOR 85.566;
+		LEVEL 0 FOR 40.0;
+		LEVEL 1 FOR 199.737;
+		LEVEL 0 FOR 0.273;
+		LEVEL 1 FOR 79.793;
+		LEVEL 0 FOR 80.0;
+		LEVEL 1 FOR 0.207;
+		LEVEL 0 FOR 159.727;
+		LEVEL 1 FOR 80.263;
+		LEVEL 0 FOR 40.0;
+		LEVEL 1 FOR 199.737;
+		LEVEL 0 FOR 0.273;
+		LEVEL 1 FOR 34.424;
+	}
+}
+
+TRANSITION_LIST("z2")
+{
+	NODE
+	{
+		REPEAT = 1;
+		LEVEL 1 FOR 205.556;
+		LEVEL 0 FOR 39.802;
+		LEVEL 1 FOR 0.198;
+		LEVEL 0 FOR 40.0;
+		LEVEL 1 FOR 39.74;
+		LEVEL 0 FOR 0.272;
+		LEVEL 1 FOR 79.79;
+		LEVEL 0 FOR 80.0;
+		LEVEL 1 FOR 0.21;
+		LEVEL 0 FOR 159.728;
+		LEVEL 1 FOR 200.26;
+		LEVEL 0 FOR 39.802;
+		LEVEL 1 FOR 0.198;
+		LEVEL 0 FOR 40.0;
+		LEVEL 1 FOR 39.74;
+		LEVEL 0 FOR 0.272;
+		LEVEL 1 FOR 34.432;
+	}
+}
+
+TRANSITION_LIST("z1")
+{
+	NODE
+	{
+		REPEAT = 1;
+		LEVEL 1 FOR 45.142;
+		LEVEL 0 FOR 39.802;
+		LEVEL 1 FOR 80.0;
+		LEVEL 0 FOR 40.198;
+		LEVEL 1 FOR 199.802;
+		LEVEL 0 FOR 80.0;
+		LEVEL 1 FOR 0.197;
+		LEVEL 0 FOR 160.0;
+		LEVEL 1 FOR 40.001;
+		LEVEL 0 FOR 39.802;
+		LEVEL 1 FOR 80.0;
+		LEVEL 0 FOR 40.198;
+		LEVEL 1 FOR 154.858;
+	}
+}
+
+DISPLAY_LINE
+{
+	CHANNEL = "x";
+	EXPAND_STATUS = COLLAPSED;
+	RADIX = Unsigned;
+	TREE_INDEX = 0;
+	TREE_LEVEL = 0;
+	CHILDREN = 1, 2, 3, 4;
+}
+
+DISPLAY_LINE
+{
+	CHANNEL = "x3";
+	EXPAND_STATUS = COLLAPSED;
+	RADIX = Unsigned;
+	TREE_INDEX = 1;
+	TREE_LEVEL = 1;
+	PARENT = 0;
+}
+
+DISPLAY_LINE
+{
+	CHANNEL = "x2";
+	EXPAND_STATUS = COLLAPSED;
+	RADIX = Unsigned;
+	TREE_INDEX = 2;
+	TREE_LEVEL = 1;
+	PARENT = 0;
+}
+
+DISPLAY_LINE
+{
+	CHANNEL = "x1";
+	EXPAND_STATUS = COLLAPSED;
+	RADIX = Unsigned;
+	TREE_INDEX = 3;
+	TREE_LEVEL = 1;
+	PARENT = 0;
+}
+
+DISPLAY_LINE
+{
+	CHANNEL = "x0";
+	EXPAND_STATUS = COLLAPSED;
+	RADIX = Unsigned;
+	TREE_INDEX = 4;
+	TREE_LEVEL = 1;
+	PARENT = 0;
+}
+
+DISPLAY_LINE
+{
+	CHANNEL = "z";
+	EXPAND_STATUS = COLLAPSED;
+	RADIX = Binary;
+	TREE_INDEX = 5;
+	TREE_LEVEL = 0;
+	CHILDREN = 6, 7, 8, 9, 10, 11, 12;
+}
+
+DISPLAY_LINE
+{
+	CHANNEL = "z7";
+	EXPAND_STATUS = COLLAPSED;
+	RADIX = Binary;
+	TREE_INDEX = 6;
+	TREE_LEVEL = 1;
+	PARENT = 5;
+}
+
+DISPLAY_LINE
+{
+	CHANNEL = "z6";
+	EXPAND_STATUS = COLLAPSED;
+	RADIX = Binary;
+	TREE_INDEX = 7;
+	TREE_LEVEL = 1;
+	PARENT = 5;
+}
+
+DISPLAY_LINE
+{
+	CHANNEL = "z5";
+	EXPAND_STATUS = COLLAPSED;
+	RADIX = Binary;
+	TREE_INDEX = 8;
+	TREE_LEVEL = 1;
+	PARENT = 5;
+}
+
+DISPLAY_LINE
+{
+	CHANNEL = "z4";
+	EXPAND_STATUS = COLLAPSED;
+	RADIX = Binary;
+	TREE_INDEX = 9;
+	TREE_LEVEL = 1;
+	PARENT = 5;
+}
+
+DISPLAY_LINE
+{
+	CHANNEL = "z3";
+	EXPAND_STATUS = COLLAPSED;
+	RADIX = Binary;
+	TREE_INDEX = 10;
+	TREE_LEVEL = 1;
+	PARENT = 5;
+}
+
+DISPLAY_LINE
+{
+	CHANNEL = "z2";
+	EXPAND_STATUS = COLLAPSED;
+	RADIX = Binary;
+	TREE_INDEX = 11;
+	TREE_LEVEL = 1;
+	PARENT = 5;
+}
+
+DISPLAY_LINE
+{
+	CHANNEL = "z1";
+	EXPAND_STATUS = COLLAPSED;
+	RADIX = Binary;
+	TREE_INDEX = 12;
+	TREE_LEVEL = 1;
+	PARENT = 5;
+}
+
+TIME_BAR
+{
+	TIME = 20800;
+	MASTER = TRUE;
+}
+;
